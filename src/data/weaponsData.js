@@ -84,7 +84,7 @@ export const weaponsBuilds = {
       alt: "Build Double Lames Raw/Crit",
       description: [
         "Un build Double Lames basé sur l'attaque et l'affinité. Si vous ne voulez pas devoir monter plusieurs Double Lames de chaque élément, ou pour affronter l'Arkveld normal ou Alpha.",
-        "Attention, un Build Double Lames avec de l'élément sera généralement supérieur en DPS (hors Arkveld).",
+        "Attention, un Build Double Lames avec de l'élément sera généralement supérieur en DPS.",
         "Parmi les bonus de set, il y a « Révolte du Jin Dahad ». Ce bonus de set ne peut pas être activé avec une quelconque attaque avec les Doubles Lames. Vous pouvez, selon votre choix, remplacer le torse Jin Dahad Y par le torse Nu Udra Y. Ils sont équivalents, mais il est préférable de choisir celui du Jin Dahad dans les cas où vous vous feriez immobiliser par l'Arkveld, ou même geler par le Jin Dahad ou Oméga Sadique, à ce moment-là, le bonus 2p Jin Dahad pourra s'activer.",
         "C'est un build polyvalent qui fonctionne aussi bien avec une arme en élémentaire, en affliction qu'en attaque.",
       ],
