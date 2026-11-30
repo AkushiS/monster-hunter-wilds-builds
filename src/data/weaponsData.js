@@ -19,7 +19,7 @@ export const weaponsBuilds = {
       alt: "Build Arc Raw/Crit",
       description: [
         "Un build Arc basé sur l'attaque et l'affinité. Si vous ne voulez pas devoir monter plusieurs Arcs de chaque élément, ou pour affronter l'Arkveld normal ou Alpha.",
-        "Attention, un Build Arc avec de l'élément sera généralement supérieur en DPS (hors Arkveld).",
+        "Attention, un Build Arc avec de l'élément sera généralement supérieur en DPS.",
         "Sur le talisman, on peut y voir les talents Quatrième tir ainsi que Géologiste, mais ils sont inutiles. Vous pouvez donc potentiellement avoir d'autres talents plus utiles. Il y a également le talent Salve mortelle pour augmenter les dégâts de Mille dragons, Perce-Dragon ou Munitions traçantes. Mais si vous n'utilisez pas souvent ces attaques, vous pouvez opter pour d'autres talents, comme Maître d'arme, Machine de guerre, etc.",
         "C'est un build polyvalent qui fonctionne aussi bien avec une arme en élémentaire, en affliction qu'en attaque.",
       ],
