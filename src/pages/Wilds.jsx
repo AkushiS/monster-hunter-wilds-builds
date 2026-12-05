@@ -24,7 +24,7 @@ const newBuilds = [
   "Double lames",
   "Build Double lames Elementaire Crit",
   "Épée & bouclier",
-  "Build SnS Elementaire Crit DPS",
+  "Build SnS Elementaire Crit",
   "Lance",
   "Build Lance Elementaire Crit",
   "Insectoglaive",

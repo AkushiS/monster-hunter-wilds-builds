@@ -133,7 +133,7 @@ export const weaponsBuilds = {
       ],
     },
     {
-      title: "Build SnS Elementaire Crit DPS",
+      title: "Build SnS Elementaire Crit",
       image: `${BASE_URL}SnS-ElemCrit.webp`,
       alt: "Build SnS Elementaire Crit",
       description: [
