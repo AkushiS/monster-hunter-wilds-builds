@@ -3,11 +3,6 @@ import Carousel from "../components/Carousel";
 function Home() {
   return (
     <main className="home">
-      <link
-        rel="canonical"
-        href="https://akushis.github.io/monster-hunter-wilds-builds/"
-      />
-
       <div className="titre-fond">
         <h1>
           <span className="accueil-h1">Bienvenue </span>
