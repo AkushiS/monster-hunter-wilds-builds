@@ -18,18 +18,7 @@ const weapons = [
   { name: "Volto-hache", className: "Volto-hache" },
 ];
 
-const newBuilds = [
-  "Arc",
-  "Build Arc Elementaire Crit",
-  "Double lames",
-  "Build Double lames Elementaire Crit",
-  "Épée & bouclier",
-  "Build SnS Elementaire Crit",
-  "Lance",
-  "Build Lance Elementaire Crit",
-  "Insectoglaive",
-  "Build Insectoglaive Elementaire Crit",
-];
+const newBuilds = [];
 const modifiedBuilds = [];
 
 function Wilds() {
